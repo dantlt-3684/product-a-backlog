@@ -47,3 +47,13 @@ Kiểm tra truy cập công khai (không token): xem mục 3.
 - Một số cột trên Project là văn bản (người phụ trách giả định) chứ không phải assignee thật.
 - Không đủ thời gian/token để cho người thứ hai chấm độc lập vài issue mẫu rồi so với điểm skill; đây là bước đáng làm nhất nếu làm thật.
 - **[CẦN NGƯỜI]** Phần bạn tự tin vào cách dùng AI ở bài này, và phần bạn thấy chưa tốt.
+
+## Kết quả kiểm tra truy cập công khai (2026-11-27, curl không token)
+
+| URL | HTTP |
+|---|---|
+| https://github.com/dantlt-3684/product-a-backlog | 200 |
+| https://github.com/users/dantlt-3684/projects/1 | 200 |
+| raw.githubusercontent.com/…/main/progress-report.md | 200 |
+
+Project có 68 mục (9 epic + 59 issue), trường Status, Iteration, Epic, Cấp, SWP đã review, Giờ ước lượng, Scope, Complexity, Người phụ trách giả định đã được gán (kiểm bằng `gh project item-list`).
